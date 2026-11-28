@@ -1,0 +1,4 @@
+klaster,nama,jumlah_hari,pm25_mean,pm25_max,pm10_mean,co2_mean,temp_mean,hum_mean,jam_puncak_pm25,persen
+1,Bersih,59,25.25,53.68,49.44,426.34,28.71,81.65,7,26.7
+2,Sedang,107,41.95,88.38,78.85,426.03,29.23,77.48,7,48.4
+3,Tercemar,55,63.63,156.9,115.62,441.63,29.06,81.49,6,24.9
