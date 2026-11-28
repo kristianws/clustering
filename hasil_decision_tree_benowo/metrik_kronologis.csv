@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted
+Kronologis,0.6,0.5538194444444444,0.7145256916996047,0.5538194444444444,0.5550682261208577,0.5792939137968377

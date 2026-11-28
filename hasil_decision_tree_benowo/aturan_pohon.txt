@@ -1,0 +1,13 @@
+|--- pm10_mean <= 83.74
+|   |--- pm10_mean <= 67.19
+|   |   |--- pm10_mean <= 52.80
+|   |   |   |--- class: Baik
+|   |   |--- pm10_mean >  52.80
+|   |   |   |--- class: Sedang
+|   |--- pm10_mean >  67.19
+|   |   |--- class: Buruk
+|--- pm10_mean >  83.74
+|   |--- pm10_mean <= 95.51
+|   |   |--- class: Buruk
+|   |--- pm10_mean >  95.51
+|   |   |--- class: Sangat Buruk
