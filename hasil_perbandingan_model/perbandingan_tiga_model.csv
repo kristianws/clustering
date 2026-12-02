@@ -1,0 +1,4 @@
+model,hari_dikelompokkan,ukuran_kelompok,silhouette,davies_bouldin,calinski_harabasz,stabilitas_ari,stabilitas_ari_std,ari_who,nmi_who,purity_who,f1_macro_who
+K-Means langsung,223,154 / 65 / 4,0.3109,1.2815,64.939,0.8128,0.1627,0.1927,0.2846,0.5112,0.3392
+Isolation Forest + K-Means,211,93 / 70 / 48,0.1993,1.6913,62.5186,0.9069,0.0656,0.3485,0.4088,0.6368,0.507
+Decision Tree,223,70 / 65 / 52 / 36,-0.0196,2.7758,26.6175,0.8675,0.0502,0.5247,0.5522,0.7758,0.765

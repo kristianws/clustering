@@ -1,5 +1,0 @@
-metrik,nilai,arah_interpretasi
-silhouette,0.3506,makin tinggi makin baik (maks 1)
-davies_bouldin,0.9494,makin kecil makin baik (min 0)
-calinski_harabasz,186.05,makin besar makin baik
-cophenetic_corr,0.6375,"makin dekat 1, dendrogram makin setia"

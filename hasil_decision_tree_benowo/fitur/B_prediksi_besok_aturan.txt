@@ -1,0 +1,21 @@
+Parameter terbaik: {'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}
+
+|--- pm25_mean_hari_ini <= 35.06
+|   |--- hum_mean <= 82.96
+|   |   |--- jam_puncak_pm10 <= 9.50
+|   |   |   |--- class: Buruk
+|   |   |--- jam_puncak_pm10 >  9.50
+|   |   |   |--- class: Sedang
+|   |--- hum_mean >  82.96
+|   |   |--- pm10_siang <= 46.45
+|   |   |   |--- class: Baik
+|   |   |--- pm10_siang >  46.45
+|   |   |   |--- class: Sedang
+|--- pm25_mean_hari_ini >  35.06
+|   |--- pm10_sore <= 42.16
+|   |   |--- class: Baik
+|   |--- pm10_sore >  42.16
+|   |   |--- pm10_sore <= 66.72
+|   |   |   |--- class: Buruk
+|   |   |--- pm10_sore >  66.72
+|   |   |   |--- class: Sangat Buruk

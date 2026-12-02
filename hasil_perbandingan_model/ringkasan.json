@@ -1,0 +1,486 @@
+{
+ "n_hari": 223,
+ "n_anomali": 12,
+ "jam_kosong_awal": 717,
+ "distribusi_who": {
+  "Baik": 29,
+  "Sedang": 64,
+  "Buruk": 67,
+  "Sangat Buruk": 63
+ },
+ "dt_params": {
+  "class_weight": "balanced",
+  "criterion": "gini",
+  "max_depth": 3,
+  "min_samples_leaf": 5,
+  "ccp_alpha": 0.01624
+ },
+ "dt_daun": 5,
+ "dt_kedalaman": 3,
+ "dt_uji": {
+  "model": "Decision Tree (uji stratified)",
+  "accuracy": 0.7777777777777778,
+  "balanced_accuracy": 0.7628205128205128,
+  "precision_macro": 0.7628205128205128,
+  "recall_macro": 0.7628205128205128,
+  "f1_macro": 0.7628205128205128,
+  "f1_weighted": 0.7777777777777778
+ },
+ "dt_kron": {
+  "model": "Decision Tree (uji kronologis)",
+  "accuracy": 0.6444444444444445,
+  "balanced_accuracy": 0.6427083333333333,
+  "precision_macro": 0.7619444444444444,
+  "recall_macro": 0.6427083333333333,
+  "f1_macro": 0.6664705882352941,
+  "f1_weighted": 0.6402875816993464
+ },
+ "dt_cm": [
+  [
+   4,
+   2,
+   0,
+   0
+  ],
+  [
+   2,
+   10,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   10,
+   2
+  ],
+  [
+   0,
+   0,
+   2,
+   11
+  ]
+ ],
+ "dt_importance": {
+  "pm10_mean": 0.9687,
+  "pm10_siang": 0.0313,
+  "pm10_max": 0.0,
+  "pm10_std": 0.0,
+  "pm10_range": 0.0
+ },
+ "tabel": [
+  {
+   "model": "K-Means langsung",
+   "hari_dikelompokkan": 223,
+   "ukuran_kelompok": "154 / 65 / 4",
+   "silhouette": 0.31089735519658535,
+   "davies_bouldin": 1.2814812149310295,
+   "calinski_harabasz": 64.93900033900023,
+   "stabilitas_ari": 0.8127986419659873,
+   "stabilitas_ari_std": 0.1626669486469944,
+   "ari_who": 0.19266315703423292,
+   "nmi_who": 0.2845670780359069,
+   "purity_who": 0.5112107623318386,
+   "f1_macro_who": 0.33917153183208226
+  },
+  {
+   "model": "Isolation Forest + K-Means",
+   "hari_dikelompokkan": 211,
+   "ukuran_kelompok": "93 / 70 / 48",
+   "silhouette": 0.19926384984583673,
+   "davies_bouldin": 1.6912971735636093,
+   "calinski_harabasz": 62.518561542426816,
+   "stabilitas_ari": 0.9068841516011631,
+   "stabilitas_ari_std": 0.06562889661843115,
+   "ari_who": 0.34848388976044653,
+   "nmi_who": 0.4088330105692199,
+   "purity_who": 0.6367713004484304,
+   "f1_macro_who": 0.5070186161436676
+  },
+  {
+   "model": "Decision Tree",
+   "hari_dikelompokkan": 223,
+   "ukuran_kelompok": "70 / 65 / 52 / 36",
+   "silhouette": -0.019632597623305274,
+   "davies_bouldin": 2.7758099728539465,
+   "calinski_harabasz": 26.617454809858053,
+   "stabilitas_ari": 0.8675132065414131,
+   "stabilitas_ari_std": 0.0501883617424254,
+   "ari_who": 0.5246861691555916,
+   "nmi_who": 0.5522224169903952,
+   "purity_who": 0.7757847533632287,
+   "f1_macro_who": 0.7650196821332456
+  }
+ ],
+ "pilih_k": [
+  {
+   "k": 2,
+   "inertia": 2246687.361729233,
+   "silhouette": 0.29827793350170906,
+   "davies_bouldin": 1.5106650517377997,
+   "calinski_harabasz": 77.94084783764697
+  },
+  {
+   "k": 3,
+   "inertia": 1926457.4541754483,
+   "silhouette": 0.19926384984583673,
+   "davies_bouldin": 1.6912971735636093,
+   "calinski_harabasz": 62.518561542426816
+  },
+  {
+   "k": 4,
+   "inertia": 1765572.7793272743,
+   "silhouette": 0.1996867597754386,
+   "davies_bouldin": 1.684149135632214,
+   "calinski_harabasz": 51.5458322351525
+  },
+  {
+   "k": 5,
+   "inertia": 1625298.1096661438,
+   "silhouette": 0.19123164414185131,
+   "davies_bouldin": 1.7150826295511556,
+   "calinski_harabasz": 46.23788394133194
+  },
+  {
+   "k": 6,
+   "inertia": 1522273.5487152475,
+   "silhouette": 0.17893999893659718,
+   "davies_bouldin": 1.6970981210558092,
+   "calinski_harabasz": 42.07682472278111
+  },
+  {
+   "k": 7,
+   "inertia": 1460553.2071654508,
+   "silhouette": 0.15983820129850104,
+   "davies_bouldin": 1.7577919398503963,
+   "calinski_harabasz": 37.804269406266
+  }
+ ],
+ "profil_km": [
+  {
+   "kelompok": "Rendah–Sedang",
+   "hari": 154,
+   "rata2_pm25": 35.00876623376624,
+   "puncak": 45.124458874458874,
+   "jam_puncak": 23,
+   "terendah": 22.742748917748916,
+   "jam_terendah": 13,
+   "pm10": 66.57924074933003,
+   "kelembapan": 79.84234822716967
+  },
+  {
+   "kelompok": "Tinggi",
+   "hari": 65,
+   "rata2_pm25": 59.87376170126169,
+   "puncak": 100.6746153846154,
+   "jam_puncak": 6,
+   "terendah": 32.00769230769231,
+   "jam_terendah": 15,
+   "pm10": 110.29983338420837,
+   "kelembapan": 79.17334223646724
+  },
+  {
+   "kelompok": "Ekstrem",
+   "hari": 4,
+   "rata2_pm25": 87.44270833333333,
+   "puncak": 349.9166666666667,
+   "jam_puncak": 16,
+   "terendah": 30.625,
+   "jam_terendah": 23,
+   "pm10": 139.04340277777777,
+   "kelembapan": 73.515625
+  }
+ ],
+ "profil_if": [
+  {
+   "kelompok": "Bersih",
+   "hari": 93,
+   "rata2_pm25": 29.42433649086875,
+   "puncak": 39.38978494623656,
+   "jam_puncak": 7,
+   "terendah": 18.978136200716847,
+   "jam_terendah": 13,
+   "pm10": 57.49103409284861,
+   "kelembapan": 80.60554488820618
+  },
+  {
+   "kelompok": "Sedang",
+   "hari": 70,
+   "rata2_pm25": 48.050316751700684,
+   "puncak": 63.66309523809523,
+   "jam_puncak": 23,
+   "terendah": 32.23571428571429,
+   "jam_terendah": 15,
+   "pm10": 87.65906320861679,
+   "kelembapan": 78.94911706349207
+  },
+  {
+   "kelompok": "Polusi Tinggi",
+   "hari": 48,
+   "rata2_pm25": 56.46600356867284,
+   "puncak": 107.7625,
+   "jam_puncak": 6,
+   "terendah": 28.90625,
+   "jam_terendah": 15,
+   "pm10": 105.28061101466051,
+   "kelembapan": 78.82305893132717
+  },
+  {
+   "kelompok": "Anomali",
+   "hari": 12,
+   "rata2_pm25": 68.54680886243386,
+   "puncak": 139.66666666666666,
+   "jam_puncak": 16,
+   "terendah": 38.729166666666664,
+   "jam_terendah": 23,
+   "pm10": 120.2163277116402,
+   "kelembapan": 77.48255621693121
+  }
+ ],
+ "anomali": [
+  {
+   "tanggal": "2025-07-26",
+   "pm25_mean": 129.57291666666666,
+   "pm25_max": 623.0,
+   "pm25_std": 149.4687236290492,
+   "pm10_mean": 192.15625,
+   "co2_mean": 434.21875,
+   "temp_mean": 30.76770833333333,
+   "hum_mean": 73.39583333333333,
+   "skor": 0.7608944323817817,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Ekstrem"
+  },
+  {
+   "tanggal": "2025-06-21",
+   "pm25_mean": 132.96875,
+   "pm25_max": 229.25,
+   "pm25_std": 60.30021416880995,
+   "pm10_mean": 241.66666666666666,
+   "co2_mean": 451.1666666666667,
+   "temp_mean": 28.977083333333336,
+   "hum_mean": 78.33333333333333,
+   "skor": 0.6913387523209323,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Tinggi"
+  },
+  {
+   "tanggal": "2025-04-19",
+   "pm25_mean": 64.7673611111111,
+   "pm25_max": 433.3333333333333,
+   "pm25_std": 80.63714417832462,
+   "pm10_mean": 110.97916666666667,
+   "co2_mean": 426.96875,
+   "temp_mean": 29.53923611111111,
+   "hum_mean": 81.51388888888889,
+   "skor": 0.627621381337153,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Tinggi"
+  },
+  {
+   "tanggal": "2025-07-27",
+   "pm25_mean": 93.77430555555554,
+   "pm25_max": 275.3333333333333,
+   "pm25_std": 61.38470339661976,
+   "pm10_mean": 149.21875,
+   "co2_mean": 431.0208333333333,
+   "temp_mean": 31.028125,
+   "hum_mean": 73.71875,
+   "skor": 0.6208331853310525,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Ekstrem"
+  },
+  {
+   "tanggal": "2025-04-16",
+   "pm25_mean": 98.875,
+   "pm25_max": 157.25,
+   "pm25_std": 32.08844773841311,
+   "pm10_mean": 181.57291666666666,
+   "co2_mean": 450.375,
+   "temp_mean": 28.973958333333343,
+   "hum_mean": 85.04166666666667,
+   "skor": 0.5770369882068977,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Tinggi"
+  },
+  {
+   "tanggal": "2025-09-02",
+   "pm25_mean": 16.885416666666668,
+   "pm25_max": 25.5,
+   "pm25_std": 4.4939446980659845,
+   "pm10_mean": 43.635416666666664,
+   "co2_mean": 411.9479166666667,
+   "temp_mean": 30.634375000000002,
+   "hum_mean": 69.69791666666667,
+   "skor": 0.5737373932949663,
+   "jenis": "Udara bersih tak biasa",
+   "kategori_who": "Baik",
+   "kelompok_kmeans_langsung": "Rendah–Sedang"
+  },
+  {
+   "tanggal": "2025-01-30",
+   "pm25_mean": 15.0625,
+   "pm25_max": 33.75,
+   "pm25_std": 8.024503912609068,
+   "pm10_mean": 34.322916666666664,
+   "co2_mean": 433.5208333333333,
+   "temp_mean": 25.897916666666664,
+   "hum_mean": 88.47916666666667,
+   "skor": 0.5687612129413883,
+   "jenis": "Udara bersih tak biasa",
+   "kategori_who": "Baik",
+   "kelompok_kmeans_langsung": "Rendah–Sedang"
+  },
+  {
+   "tanggal": "2025-06-27",
+   "pm25_mean": 76.44791666666667,
+   "pm25_max": 247.0,
+   "pm25_std": 59.692098521544686,
+   "pm10_mean": 141.5,
+   "co2_mean": 434.9791666666667,
+   "temp_mean": 30.76770833333333,
+   "hum_mean": 73.02083333333333,
+   "skor": 0.5659731182675111,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Ekstrem"
+  },
+  {
+   "tanggal": "2025-07-13",
+   "pm25_mean": 49.97569444444445,
+   "pm25_max": 254.33333333333334,
+   "pm25_std": 58.418193573105924,
+   "pm10_mean": 73.29861111111111,
+   "co2_mean": 412.84375,
+   "temp_mean": 30.04791666666667,
+   "hum_mean": 73.92708333333333,
+   "skor": 0.5519200107621557,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Buruk",
+   "kelompok_kmeans_langsung": "Ekstrem"
+  },
+  {
+   "tanggal": "2025-01-05",
+   "pm25_mean": 48.635416666666664,
+   "pm25_max": 297.0,
+   "pm25_std": 60.45951660115162,
+   "pm10_mean": 77.59375,
+   "co2_mean": 437.6979166666667,
+   "temp_mean": 27.632291666666664,
+   "hum_mean": 85.5625,
+   "skor": 0.5442492250470495,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Buruk",
+   "kelompok_kmeans_langsung": "Rendah–Sedang"
+  },
+  {
+   "tanggal": "2025-09-03",
+   "pm25_mean": 22.00267857142857,
+   "pm25_max": 48.0,
+   "pm25_std": 9.245924978909178,
+   "pm10_mean": 52.59940476190476,
+   "co2_mean": 412.49583333333334,
+   "temp_mean": 31.371904761904762,
+   "hum_mean": 66.81845238095238,
+   "skor": 0.5423936147040233,
+   "jenis": "Udara bersih tak biasa",
+   "kategori_who": "Baik",
+   "kelompok_kmeans_langsung": "Rendah–Sedang"
+  },
+  {
+   "tanggal": "2025-06-03",
+   "pm25_mean": 73.59375,
+   "pm25_max": 184.25,
+   "pm25_std": 47.51823520113552,
+   "pm10_mean": 144.05208333333334,
+   "co2_mean": 453.0729166666667,
+   "temp_mean": 29.937500000000004,
+   "hum_mean": 80.28125,
+   "skor": 0.5345870848174055,
+   "jenis": "Lonjakan polusi",
+   "kategori_who": "Sangat Buruk",
+   "kelompok_kmeans_langsung": "Tinggi"
+  }
+ ],
+ "silang": {
+  "kmeans": {
+   "Baik": {
+    "Ekstrem": 0,
+    "Rendah–Sedang": 29,
+    "Tinggi": 0
+   },
+   "Sedang": {
+    "Ekstrem": 0,
+    "Rendah–Sedang": 62,
+    "Tinggi": 2
+   },
+   "Buruk": {
+    "Ekstrem": 1,
+    "Rendah–Sedang": 52,
+    "Tinggi": 14
+   },
+   "Sangat Buruk": {
+    "Ekstrem": 3,
+    "Rendah–Sedang": 11,
+    "Tinggi": 49
+   }
+  },
+  "ifkmeans": {
+   "Baik": {
+    "Anomali": 3,
+    "Bersih": 26,
+    "Polusi Tinggi": 0,
+    "Sedang": 0
+   },
+   "Sedang": {
+    "Anomali": 0,
+    "Bersih": 59,
+    "Polusi Tinggi": 3,
+    "Sedang": 2
+   },
+   "Buruk": {
+    "Anomali": 2,
+    "Bersih": 8,
+    "Polusi Tinggi": 13,
+    "Sedang": 44
+   },
+   "Sangat Buruk": {
+    "Anomali": 7,
+    "Bersih": 0,
+    "Polusi Tinggi": 32,
+    "Sedang": 24
+   }
+  },
+  "dtree_cv": {
+   "Baik": {
+    "Baik": 23,
+    "Buruk": 0,
+    "Sangat Buruk": 0,
+    "Sedang": 6
+   },
+   "Sedang": {
+    "Baik": 13,
+    "Buruk": 12,
+    "Sangat Buruk": 0,
+    "Sedang": 39
+   },
+   "Buruk": {
+    "Baik": 0,
+    "Buruk": 53,
+    "Sangat Buruk": 7,
+    "Sedang": 7
+   },
+   "Sangat Buruk": {
+    "Baik": 0,
+    "Buruk": 5,
+    "Sangat Buruk": 58,
+    "Sedang": 0
+   }
+  }
+ }
+}

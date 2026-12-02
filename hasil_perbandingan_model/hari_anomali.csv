@@ -1,0 +1,13 @@
+tanggal,pm25_mean,pm25_max,pm25_std,pm10_mean,co2_mean,temp_mean,hum_mean,skor,jenis,kategori_who,kelompok_kmeans_langsung
+2025-07-26,129.57,623.0,149.47,192.16,434.22,30.77,73.4,0.76,Lonjakan polusi,Sangat Buruk,Ekstrem
+2025-06-21,132.97,229.25,60.3,241.67,451.17,28.98,78.33,0.69,Lonjakan polusi,Sangat Buruk,Tinggi
+2025-04-19,64.77,433.33,80.64,110.98,426.97,29.54,81.51,0.63,Lonjakan polusi,Sangat Buruk,Tinggi
+2025-07-27,93.77,275.33,61.38,149.22,431.02,31.03,73.72,0.62,Lonjakan polusi,Sangat Buruk,Ekstrem
+2025-04-16,98.88,157.25,32.09,181.57,450.38,28.97,85.04,0.58,Lonjakan polusi,Sangat Buruk,Tinggi
+2025-09-02,16.89,25.5,4.49,43.64,411.95,30.63,69.7,0.57,Udara bersih tak biasa,Baik,Rendah–Sedang
+2025-01-30,15.06,33.75,8.02,34.32,433.52,25.9,88.48,0.57,Udara bersih tak biasa,Baik,Rendah–Sedang
+2025-06-27,76.45,247.0,59.69,141.5,434.98,30.77,73.02,0.57,Lonjakan polusi,Sangat Buruk,Ekstrem
+2025-07-13,49.98,254.33,58.42,73.3,412.84,30.05,73.93,0.55,Lonjakan polusi,Buruk,Ekstrem
+2025-01-05,48.64,297.0,60.46,77.59,437.7,27.63,85.56,0.54,Lonjakan polusi,Buruk,Rendah–Sedang
+2025-09-03,22.0,48.0,9.25,52.6,412.5,31.37,66.82,0.54,Udara bersih tak biasa,Baik,Rendah–Sedang
+2025-06-03,73.59,184.25,47.52,144.05,453.07,29.94,80.28,0.53,Lonjakan polusi,Sangat Buruk,Tinggi

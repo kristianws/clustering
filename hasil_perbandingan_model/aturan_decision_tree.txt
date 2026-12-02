@@ -1,0 +1,15 @@
+Parameter: {'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 5, 'ccp_alpha': 0.01623964}
+
+|--- pm10_mean <= 92.22
+|   |--- pm10_mean <= 52.80
+|   |   |--- pm10_siang <= 41.58
+|   |   |   |--- class: Baik
+|   |   |--- pm10_siang >  41.58
+|   |   |   |--- class: Sedang
+|   |--- pm10_mean >  52.80
+|   |   |--- pm10_mean <= 72.51
+|   |   |   |--- class: Sedang
+|   |   |--- pm10_mean >  72.51
+|   |   |   |--- class: Buruk
+|--- pm10_mean >  92.22
+|   |--- class: Sangat Buruk

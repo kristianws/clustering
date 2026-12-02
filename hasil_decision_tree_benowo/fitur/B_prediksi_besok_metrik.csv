@@ -1,0 +1,4 @@
+model,accuracy,f1_macro
+Baseline mayoritas,0.1628,0.07
+Baseline persistence (besok = hari ini),0.3953,0.3462
+Decision Tree H+1,0.3488,0.2893
